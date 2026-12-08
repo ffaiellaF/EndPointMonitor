@@ -1,3 +1,4 @@
+// ESTE ES UN CAMBIO DE PRUEBA PARA VERIFICAR QUE SE HACE EL COMMIT CORRECTAMENTE
 // Configuración de endpoints para monitoreo
 // Este archivo contiene la definición de todos los endpoints a monitorear
 // Las URLs base, credenciales y rutas se configuran en el archivo .env
